@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Preinscripción</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            text-align: center;
+            background-color: black;
+        }
+        h1 {
+            color: #00fdbe;
+            text-align: center;
+        }
+        label {
+            font-weight: bold;
+            text-align: center;
+            color:#00fdbe
+        }
+        input[type="text"],
+        select,
+        textarea {
+            padding: 5px;
+            margin-top: 5px;
+            text-align: center;
+        }
+        button {
+            padding: 8px 20px;
+            background-color: #e77b08;
+            color:#00fdbe;
+            border: none;
+            cursor: pointer;
+            text-align: center;
+            border-radius: 50%;
+        }
+        button:hover {
+            background-color: #1b2cdf;
+        }
+    </style>
+</head>
+<body>
+    <h1>Ciclos de Grado Superior Almi</h1>
+    
+    <form action="ikertarea.php" method="POST">
+        <p>
+            <label>Nombre y apellidos:</label><br>
+            <input type="text" name="nombre" size="40" required>
+        </p>
+
+        <p>
+            <label>Ciclo de Grado Superior:</label><br>
+            <select name="ciclo" required>
+                <option value="">-- Selecciona uno de nuestros ciclos --</option>
+                <option value="DAW">Desarrollo de Aplicaciones Web (DAW)</option>
+                <option value="DAM">Desarrollo de Aplicaciones Multiplataforma (DAM)</option>
+                <option value="ASIR">Administración de Sistemas Informáticos en Red (ASIR)</option>
+                <option value="Ciberseguridad">Ciberseguridad</option>
+                <option value="Marketing">Marketing y Publicidad</option>
+                <option value="Automatización">Automatización y Robótica Industrial</option>
+            </select>
+        </p>
+
+        <p>
+            <label>Motivo?:</label><br>
+            <textarea name="motivo" rows="5" cols="40" required></textarea>
+        </p>
+
+        <p>
+            <input type="checkbox" name="euskera" value="si">
+            <label>Quiero cursarlo en vascuence</label>
+        </p>
+
+        <p>
+            <button type="submit">Enviar</button>
+        </p>
+    </form>
+</body>
+</html>
